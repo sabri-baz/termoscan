@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1) Kurulum: sanal ortam + paketler",
+      "type": "shell",
+      "windows": { "command": "py -m venv .venv; .\\.venv\\Scripts\\python.exe -m pip install --upgrade pip; .\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt" },
+      "linux":   { "command": "python3 -m venv .venv && ./.venv/bin/python -m pip install -r requirements.txt" },
+      "osx":     { "command": "python3 -m venv .venv && ./.venv/bin/python -m pip install -r requirements.txt" },
+      "problemMatcher": []
+    },
+    {
+      "label": "2) Paneli başlat",
+      "type": "shell",
+      "windows": { "command": ".\\.venv\\Scripts\\python.exe -m streamlit run app.py" },
+      "linux":   { "command": "./.venv/bin/python -m streamlit run app.py" },
+      "osx":     { "command": "./.venv/bin/python -m streamlit run app.py" },
+      "problemMatcher": []
+    }
+  ]
+}

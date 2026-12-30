@@ -1,0 +1,40 @@
+# Tema ayarları Streamlit 1.68 ile yazıldı (projenin .venv ortamı)
+[theme]
+base = "light"
+primaryColor = "#C2410C"
+linkColor = "#C2410C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F4F8"
+textColor = "#1E293B"
+borderColor = "#DFE5EC"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseFontSize = 15
+baseRadius = "8px"
+headingFontSizes = ["1.6rem", "1.3rem", "1.1rem", "1rem", "0.95rem", "0.9rem"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+metricValueFontSize = "1.6rem"
+metricValueFontWeight = 700
+paddingTop = "0.5rem"
+paddingBottom = "3rem"
+dataframeHeaderBackgroundColor = "#F1F4F8"
+chartCategoricalColors = ["#C2410C", "#2563EB", "#0F766E", "#B45309", "#7C3AED", "#DB2777", "#64748B"]
+
+[theme.sidebar]
+backgroundColor = "#111C2E"
+secondaryBackgroundColor = "#1E2C42"
+codeBackgroundColor = "#1E2C42"
+codeTextColor = "#F8FAFC"
+textColor = "#E2E8F0"
+borderColor = "#2C3C55"
+primaryColor = "#EA580C"
+linkColor = "#FDBA74"
+
+[server]
+maxUploadSize = 500
+fileWatcherType = "none"   # torch ile Windows uyumluluk uyarılarını önler
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"

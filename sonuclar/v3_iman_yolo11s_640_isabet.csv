@@ -1,0 +1,3 @@
+bolme,esik,isabet_recall,isabet_precision,F1,goruntu_dogruluk
+VAL,0.15,0.919,0.8,0.856,0.973
+TEST,0.15,0.914,0.792,0.849,0.993

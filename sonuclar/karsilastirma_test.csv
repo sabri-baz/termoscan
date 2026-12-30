@@ -1,0 +1,4 @@
+yontem,AP50,esik,isabet_recall,isabet_precision,F1,goruntu_dogruluk,ms
+Klasik görüntü işleme,0.046,0.0,0.722,0.438,0.545,0.899,180.942
+YOLO (v3_iman_yolo11s_640),0.641,0.15,0.914,0.792,0.849,0.993,12.306
+Hibrit (YOLO + ΔT),0.641,0.15,0.914,0.792,0.849,0.993,42.496
